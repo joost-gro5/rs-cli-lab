@@ -1,0 +1,6 @@
+# rs-cli-lab (joost-gro5) local ignores
+target/
+dist/
+.env.local
+.direnv/
+.vscode/
